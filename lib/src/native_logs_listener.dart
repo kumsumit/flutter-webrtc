@@ -32,7 +32,7 @@ class NativeLogsListener {
     });
   }
 
-  void handleEvent(String event, final Map<dynamic, dynamic> map) async {
+  void handleEvent(String event, Map<dynamic, dynamic> map) async {
     switch (map['event']) {
       case 'onLogData':
         if (_logger != null) {
